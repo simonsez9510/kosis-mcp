@@ -2,6 +2,7 @@
   "name": "kosis-mcp",
   "version": "1.0.0",
   "description": "KOSIS 국가통계포털 MCP Server — 통계목록, 통계자료, 통합검색, 주요지표 등 7개 서비스",
+  "license": "MIT",
   "type": "module",
   "main": "build/index.js",
   "bin": {
